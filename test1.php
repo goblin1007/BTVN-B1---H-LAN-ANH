@@ -11,7 +11,7 @@
     ?>
 
     <h1>
-        Hôm nay là ngày thứ hai
+        Hôm nay là ngày thứ nam
     </h1>
 </body>
 </html>
